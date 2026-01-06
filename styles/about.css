@@ -1,0 +1,617 @@
+/* =============== About Page Styling ========================= */
+
+.about{
+    background-color: #fff;
+    background-image: none;
+    /* height: 100vh; */
+}
+
+.about .navbar{
+    background-color: var(--primary-color);
+    padding-bottom: 1rem;
+}
+
+.about h3{
+    color: var(--primary-color);
+}
+
+.about .hero{
+    text-align: center;
+    margin: 2rem auto;
+    max-width: 620px;
+    line-height: 58px; 
+    letter-spacing: -2.4px;
+}
+
+.down{
+    position: relative;
+    width: 100%;
+}
+
+.pics img{
+   width: 100%; 
+}
+
+.overp{
+    /* position: absolute;
+    bottom: -300px;
+    right: 50px;
+    width: 100%; */
+    width: 100%;
+}
+
+
+/* =============== Team Section ========================= */
+
+.team{
+    margin-block: 2rem;
+}
+
+.team-ctn{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin: 0 auto;
+}
+
+.team-ctn h3{
+    font-family: Gangster Grotesk;
+    font-size: 16px;
+}
+
+.team-ctn p{
+    font-size: 12px;
+    font-family: 'Space Mono', monospace;
+}
+
+.team-ctn .text p{
+    font-family: Gangster Grotesk;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+}
+
+.team-ctn .text h1{
+    font-family: Space Mono;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: -2.8px;
+    margin-bottom: 0.8rem;
+}
+
+.team-single{
+    width: 100%;
+    max-width: 250px;
+}
+
+.team-ctn .grow{
+    width: 100%;
+    max-width: 871px;
+    display: flex;
+    gap: 2rem;
+    background-color: var(--secondary-color);
+    align-items: center;
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 24px;
+    flex-wrap: wrap-reverse;
+    /* justify-content: space-evenly; */
+}
+
+.grow-btn{
+    margin-top: 0rem;
+    margin-left: 0px;
+}
+
+.grow p{
+    /* font-size: 18px; */
+    width: 100%;
+    max-width: 525px;
+    font-family: Gangster Grotesk;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    margin-block: 1rem;
+}
+
+.card{
+    padding: 24px 24px 18px 24px;
+    background-color: var(--lime);
+    border-radius: 12px;
+}
+
+.card img{
+    width: 100%;
+}
+
+
+/* =============== Story Section ========================= */
+
+.story{
+    /* width: 100%; */
+    /* float: left; */
+}
+
+.story p{
+    color: var(--Black-1, #000E0A);
+    font-family: Gangster Grotesk;
+    font-size: 18px;
+    font-style: normal;
+    max-width: 980px;
+    font-weight: 400;
+    line-height: 32px; /* 150% */
+    margin-block: 2rem;
+}
+
+.story h1{
+    font-size: 48px;
+}
+
+
+/* =============== Value Section ========================= */
+
+.values{
+    padding: 3rem 0;
+}
+
+.values h1{
+    font-size: 48px;
+    margin-bottom: 2rem;
+}
+
+.value-ctn h3{
+    font-family: Gangster Grotesk;
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: -1.8px;
+}
+
+.value-ctn{
+    display: flex;
+    gap: 3rem;
+    /* flex-wrap: wrap; */
+}
+
+.value-ctn .value-img{
+    width: 100%;
+    max-width: 400px;
+}
+
+.value-img img{
+    width: 100%;
+}
+
+.value-text{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    row-gap: 2rem;
+}
+
+.value-text .each{
+    width: 100%;
+    max-width: 280px;
+}
+
+.value-text img{
+    width: 100%;
+    max-width: 50px;
+}
+
+/* =============== Mission Section ========================= */
+
+.team-ctn{
+    justify-content: center;
+}
+
+.mission{
+    background-image: url('../img/about/mission-bg.png');
+    background-size: 100%;
+    background-repeat:no-repeat;
+    margin: 3rem auto;
+    /* min-height: 500px; */
+    border-radius: 12px;
+}
+
+.mission-text{
+    width: 100%;
+    max-width: 600px;
+    /* padding: 4rem; */
+    padding-right: 2rem;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    flex-direction: column;
+    /* align-items: center; */
+    /* vertical-align: middle; */
+    text-align: left;
+
+}
+
+.mission-text h3{
+    text-align: left;
+    font-size: 48px;
+    color: var(--lime);
+}
+
+.mission-text p{
+    color: #fff;
+    font-family: Gangster Grotesk;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 36px;
+}
+
+
+
+
+
+/* ================ Media Query ===================== */
+
+@media screen and (max-width: 800px) {
+    .value-img {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .mission{
+        background-image: url('../img/about/misision-mobile.png');
+        background-size: cover;
+        background-repeat:no-repeat;
+        margin: 3rem auto;
+        /* min-height: 500px; */
+        border-radius: 12px;
+    }
+
+    .mission-text h3{
+        font-size: 26px;
+    }
+
+    .values{
+        padding: 2rem 0;
+    }
+
+    .values h1{
+        font-size: 26px;
+    }
+
+    .value-img {
+        display: none;
+    }
+
+    .mission-text p{
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .mission-text{
+        width: 100%;
+        max-width: 600px;
+        /* padding: 4rem; */
+        padding: 4rem;
+        height: 100%;
+        display: block;
+        /* justify-content: center;
+        margin-left: auto;
+        flex-direction: column;
+        text-align: left; */
+    
+    }
+
+    .grow{
+        padding: 1rem;
+    }
+
+    .story h1{
+        font-size: 28px;
+    }
+
+    .story p{
+        font-size: 16px;
+        line-height: 24px;
+        margin-block: 1rem;
+    }
+
+    .team-ctn .text h1{
+        font-size: 32px;
+    }
+
+    
+}
+
+
+/* ================ Service Page ===================== */
+
+.our-services h1{
+    font-family: Space Mono;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 75px; /* 117.188% */
+    letter-spacing: -3.2px;
+}
+
+.real{
+    padding-block: 3rem;
+}
+
+.consult{
+    
+}
+
+.consult h3, .develop h3{
+    color: #37393F;
+    background-color: var(--light-color);
+    font-family: Space Mono;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 52.8px; /* 110% */
+    letter-spacing: -2.4px;
+    width: 100%;
+    max-width: 350px;
+    padding: 1.5rem;
+    margin-bottom: 3rem;
+    border-radius: 1px;
+}
+
+.invest h3, .manage h3{
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+    font-family: Space Mono;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 52.8px; /* 110% */
+    letter-spacing: -2.4px;
+    width: 100%;
+    max-width: 350px;
+    padding: 1.5rem;
+    margin-bottom: 3rem;
+    border-radius: 1px;
+}
+
+.general-flex{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    row-gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.general-flex.reverse{
+    flex-wrap: wrap-reverse;
+}
+
+.general-text{
+    width: 100%;
+    max-width: 730px;
+}
+
+.general-flex img{
+    width: 100%;
+    max-width: 250px;
+}
+
+/* ================ Contact Section ===================== */
+
+.contact{
+    margin: 2rem 0;
+}
+
+.radio-ctn{
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.contact{
+    background-image: url('../img/about/form.png');
+    background-position-y: center;
+    background-position-x: right;
+    background-repeat: no-repeat;
+    /* background-size: 0%; */
+}
+
+.each-input{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 8px;
+    flex-shrink: 0;
+    margin-block: 0.9rem;
+}
+
+.each-input label{
+    color: #828282;
+}
+
+.each-input input{
+    padding: 16px 32px;
+    width: 60%;
+    border: 1px solid #CACACA;
+}
+
+::placeholder{
+    width: 100%;
+}
+
+.each-input textarea{
+    padding: 16px 32px;
+    width: 60%;
+    min-height: 300px;
+}
+
+
+@media screen and (max-width: 500px) {
+
+    .our-services h1{
+        font-size: 36px;
+    }
+
+    .general-flex img{
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .general-text{
+        text-align: center;
+        
+    }
+
+    .general-text btn-align{
+        text-align: center;
+    }
+
+    .real{
+        padding-block: 1.5rem;
+    }
+
+    .invest h3, .manage h3, .consult h3, .develop h3{
+        font-size: 22px;
+        line-height: 23px;
+        max-width: 150px;
+        padding: 1rem;
+    }
+
+    .general-text p{
+        font-size: 14px;
+    }
+}
+
+
+
+
+/* ================ Land Sales Page ===================== */
+
+.land-hero{
+    background: url('../img/about/land-hero.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.land-herotext {
+    min-height: 500px;
+}
+
+.land-hero h3{
+    color: var(--White, #FFF);
+    text-align: center;
+    font-family: Space Mono;
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 67px; /* 119.643% */
+    letter-spacing: -2.8px; 
+    
+}
+
+.land-herotext{
+    width: 100%;
+    max-width: 641px;
+    padding: 3rem 0;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.land-hero span{
+    font-weight: 400;
+    font-family: 'Space Mono', monospace;
+    font-style: italic;
+}
+
+.land-hero-btn{
+    padding: 13px 56px;
+    background-color: #fff;
+    font-size: 16px;
+    color: var(--primary-color);
+    margin-top: 2rem;
+    border: none;
+    border-radius: 2px;
+    font-weight: 700px;
+    font-family: Gangster Grotesk;
+}
+
+/* ================ Land Sales Page ===================== */
+
+.land-ctn h3{
+    color: black;
+    padding-bottom: 2rem;
+}
+
+.land-flex{
+    display: flex;
+    flex-direction: column;
+}
+
+.land-details{
+    position: relative;
+}
+
+.land-details img{
+    width: 100%;
+    border-radius: 12px;
+}
+
+.land-details h3{
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    font-size: 48px;
+    color: #fff;
+}
+
+.land-text{
+    width: 85%;
+    background-color: red !important;
+    margin-top: -70px;
+    margin-inline: auto;
+    z-index: 600;
+}
+
+
+@media screen and (max-width: 500px) {
+    .land-hero h3{
+        font-size: 32px;
+        line-height: 39px;
+    }
+
+    .land-herotext{
+        width: 100%;
+        max-width: 336px;
+        min-height: 350px;
+    }
+
+    .land-details h3{
+        font-size: 20px;
+    }
+
+    .contact{
+        background-image: none;
+    }
+
+    .info input, textarea{
+        width: 100%;
+    }
+
+    .info .btn-build{
+        width: 100%;
+    }
+
+
+}

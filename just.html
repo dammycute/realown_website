@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="styles.css"> -->
+    <title>Continuous Slideshow</title>
+</head>
+
+<body>
+    <style>
+        /* styles.css */
+        .slideshow-container {
+            position: relative;
+            overflow: hidden;
+            max-width: 100%;
+        }
+
+        .active-slide {
+            float: left;
+            width: 100%;
+            padding-top: 75%;
+            /* 4:3 aspect ratio, adjust as needed */
+            background-size: cover;
+            background-position: center;
+            transition: background-image 0.5s;
+        }
+
+        .thumbnail-container {
+            float: left;
+            width: 100%;
+            padding-top: 15%;
+            /* Adjust the thumbnail height as needed */
+            overflow-y: auto;
+        }
+
+        .thumbnail-container img {
+            width: auto;
+            height: 100%;
+            max-width: 100%;
+            margin: 5px;
+            cursor: pointer;
+            opacity: 0.7;
+        }
+
+        .thumbnail-container img:hover {
+            opacity: 1;
+        }
+
+        @media screen and (min-width: 768px) {
+            .slideshow-container {
+                max-width: 768px;
+            }
+
+            .active-slide {
+                width: 70%;
+                padding-top: 50%;
+                /* Adjust for different aspect ratios */
+            }
+
+            .thumbnail-container {
+                width: 30%;
+                padding-top: 50%;
+                /* Adjust thumbnail height */
+            }
+        }
+    </style>
+
+    <div class="slideshow-container">
+        <div class="active-slide">
+            <!-- Active Image Goes Here -->
+        </div>
+        <div class="thumbnail-container">
+            <!-- Thumbnail Images Go Here -->
+        </div>
+    </div>
+    <script>
+        // script.js
+        const activeSlide = document.querySelector('.active-slide');
+        const thumbnailContainer = document.querySelector('.thumbnail-container');
+
+        const images = [
+            'first.png',
+            'second.png',
+            'third.png',
+            // Add more image URLs as needed
+        ];
+
+        let currentIndex = 0;
+
+        function changeSlide() {
+            activeSlide.style.backgroundImage = `url(${images[currentIndex]})`;
+            currentIndex = (currentIndex + 1) % images.length;
+        }
+
+        function createThumbnails() {
+            images.forEach((image, index) => {
+                const thumbnail = document.createElement('img');
+                thumbnail.src = image;
+                thumbnail.addEventListener('click', () => {
+                    activeSlide.style.backgroundImage = `url(${image})`;
+                });
+                thumbnailContainer.appendChild(thumbnail);
+            });
+        }
+
+        createThumbnails();
+        setInterval(changeSlide, 5000); // Change slide every 5 seconds (adjust as needed)
+
+    </script>
+</body>
+
+</html>
